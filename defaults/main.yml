@@ -3,10 +3,6 @@
 # Here is the right place to put the role's input variables.
 # This file also serves as a documentation for such a variables.
 
-# Examples of role input variables:
-# postgresql_version: 16
-# postgresql_password: secretpassword
-# postgresql_cert_name: /etc/certs/server
 postgresql_ssl_enable: false
 
 # If you want to generate the certificas in the postgresql role
